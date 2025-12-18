@@ -9,4 +9,6 @@ const userSchema=new mongoose.Schema({
     authProviderId:{type:String },
 
 })
-export const User=mongoose.model("User",userSchema);
+
+// Reuse model if it was already compiled (avoids OverwriteModelError in dev/hot reload)
+export const User = mongoose.models?.User || mongoose.model("User", userSchema);

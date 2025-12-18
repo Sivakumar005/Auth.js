@@ -1,5 +1,6 @@
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { register } from "@/action/user";
 
 export default function Register() {
   return (
@@ -16,7 +17,7 @@ export default function Register() {
           </p>
         </div>
 
-        <form className="space-y-5">
+        <form className="space-y-5" action={register}>
           
           <div>
             <Label htmlFor="firstname" className="text-slate-300">
@@ -26,6 +27,7 @@ export default function Register() {
               id="firstname"
               type="text"
               placeholder="John"
+              name="firstname"
               className="mt-1 bg-slate-800 border-slate-700 text-white placeholder:text-slate-500 focus:border-indigo-500 focus:ring-indigo-500"
             />
           </div>
@@ -38,6 +40,7 @@ export default function Register() {
               id="lastname"
               type="text"
               placeholder="Doe"
+              name="lastname"
               className="mt-1 bg-slate-800 border-slate-700 text-white placeholder:text-slate-500 focus:border-indigo-500 focus:ring-indigo-500"
             />
           </div>
@@ -50,6 +53,7 @@ export default function Register() {
               id="email"
               type="email"
               placeholder="john@example.com"
+              name="email"
               className="mt-1 bg-slate-800 border-slate-700 text-white placeholder:text-slate-500 focus:border-indigo-500 focus:ring-indigo-500"
             />
           </div>
@@ -62,6 +66,7 @@ export default function Register() {
               id="password"
               type="password"
               placeholder="••••••••"
+              name="password"
               className="mt-1 bg-slate-800 border-slate-700 text-white placeholder:text-slate-500 focus:border-indigo-500 focus:ring-indigo-500"
             />
           </div>
